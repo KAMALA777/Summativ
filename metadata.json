@@ -1,0 +1,6 @@
+{
+  "name": "KurikulumQiymət — KSQ və BSQ Hazırlama Platforması",
+  "description": "1–11-ci siniflər üzrə Azərbaycan Respublikasının ümumtəhsil kurikulum standartlarına uyğun KSQ və BSQ summativ qiymətləndirmə materialları, cədvəl/diaqramlar və A4 çap vərəqləri hazırlayan müəllim platforması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
